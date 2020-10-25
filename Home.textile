@@ -1,9 +1,11 @@
 *Welcome to the Rain Statistics wiki!*
-Le explicare como acceder al sistema porque esta la Data Base y la plantilla de carga masiva en el directorio de basic.
+Explicación basico para el uso del sistema, Data Base y plantilla para la carga masiva de precipitaciones en el directorio de basic.
+
 La plantilla que deje en este directorio que nombramos en la parte superior debe ser llenado absolutamente todos los casilleros de los días y mes, los cuales debe ser para que funcione correctamente de la siguiente forma:
 - Insertar un "-", el cual significa que ese día en el mes no existe como por ejemplo el día 30 de febrero.
 - Insertar un valor que la precipitación de ese día hubo como puede ser 0 o el correspondiente al mismo.
 - En la esquina superior izquierda se encuentra la palabra año, esta tiene que ser removida y reemplaza por el año correspondiente a la carga.
+
 Luego, dentro del directorio vamos a contener la Data Base base que le permitirá utilizar el sistema. Esta Data Base es SQL con el motor MySQL, lo que cuenta con un usuario por defecto con las características que especificamos abajo:
 - *User:* root
 - *Password:* 1234
