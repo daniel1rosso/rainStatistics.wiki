@@ -1,0 +1,4 @@
+*Welcome to the Rain Statistics wiki!*
+A continuación podra visualizar la hoja de calculo base para poder realizar la carga masiva de datos y DataBase para poder probar el sistema. Esto cuenta con un usuario por defecto asi accede al mismo si lo baja, esta DataBase es SQL basada en el motor MySQL.
+User: root
+Password: 1234 
